@@ -1,0 +1,72 @@
+Here is your complete, copy-pasteable 1-Page LP Execution Playbook & Tracking Log, calibrated for your evening routine in Antananarivo (EAT / UTC+3) and ready for your January 1 launch.
+
+CLMM LIQUIDITY FARMING PLAYBOOK & LOG
+
+Goal: Scale from $8.00 (+ $20/mo) to $7,000 (0/100 All-Solid Passive Income) without quitting your full-time job.
+Daily Check Window: 7:00 PM – 9:00 PM EAT (Peak US trading hours; 15 minutes max).
+
+1. PRE-ENTRY SAFETY FILTER (ALL 4 MUST PASS)
+
+Before putting a single dollar into any volatile memecoin pool, verify on DexScreener, RugCheck, or Bubblemaps:
+• Age: Token is at least 14–30 days old and has survived at least two 40%+ dips with recoveries.
+• Contract & Liquidity: Liquidity is 100% burned/locked, mint authority is disabled, and top 10 holders own < 25% of supply.
+• Activity Ratio: 24-hour trading volume is 2x to 5x higher than the pool's total liquidity (TVL).
+• Position Size Limit: Your deposit is < 1%–2% of the pool's TVL and never exceeds $150 per memecoin pool.
+
+2. RANGE FORMULAS & SETUP RULES
+
+
+A. Tactical Volatile Engine (One-Sided Base Asset — e.g., 100% SOL or 100% ETH)
+
+Used for established memecoins so you only enter on dips and stop buying if a coin crashes.
+• Upper Bound (Max Price): Current Price × 0.98 (-2% below current price)
+• Lower Bound (Min Price / Soft-Stop): Current Price × 0.75 (-25% below current price)
+• Deposit Ratio: 100% SOL/ETH | 0% Memecoin
+
+B. Solid Base Engine (Two-Sided 50/50 — e.g., SOL/USDC, ETH/USDC)
+
+Used for long-term wealth preservation and crash-volume fee harvesting.
+• Upper Bound (Max Price): Current Price × 1.20 (+20%)
+• Lower Bound (Min Price): Current Price ÷ 1.20 (-16.67%)
+• Deposit Ratio: 50% Base Asset | 50% Stablecoin (USDC/USDT)
+
+3. EVENING DECISION TREE (7:00 PM – 9:00 PM EAT)
+
+• Price is INSIDE your range: Do nothing. Let fees accumulate in the vault.
+• Price went ABOVE -2% (100% SOL, earning $0): Wait 24 hours. If a new higher floor holds, close the position (pay ~$0.02 gas), claim fees, and open a fresh -2% to -25% range at the new price.
+• Price dropped BELOW -25% (Soft-Stop Hit, 100% Memecoin): DO NOT PANIC-CLOSE. Leave it parked for 48–72 hours to catch the bounce. Only close at a loss if volume dies completely (< 0.5x TVL) for 5+ straight days.
+• Fee Claiming Rule: Never claim fees under $1.00 (gas eats profits). When claiming memecoin fees, swap the memecoin half into SOL/USDC immediately.
+
+4. CAPITAL MILESTONE TRIGGERS
+
+
+Milestone	Total Capital	Allocation Rule & Action
+Stage 1: Ignition	$8.00 → $25.00	100% Volatile in 1 established memecoin pool. Add $20 on the 1st of each month.
+Stage 2: Split Risk	$25.00 → $51.00	100% Volatile, split across 2 separate memecoin pools (~$12–$25 each).
+Stage 3: Fail-Safe Vault	$51.00 → $1,412	Activate 15% Solid / 85% Volatile. Route 15% of weekly profits into SOL/USDC (never withdraw from it). Split the 85% across 3–8 memecoins (max $150/pool).
+Stage 4: Paycheck Option	≥ $350.00	(Optional) Stop your $20/mo out-of-pocket deposits and withdraw up to 8%/month for personal use.
+Stage 5: Overflow Shift	$1,412 → $7,000	Cap Volatile bucket at $1,200 (8 pools × $150). Route 100% of all new profits straight into Solid pairs (SOL/USDC, ETH/USDC).
+Stage 6: 0/100 Retirement	≥ $7,000	Close all memecoin pools. Move 100% into 2–3 deep Solid/Stable pools (~$17.50/day / ~$525/mo passive income with weekly checks).
+
+
+5. WEEKLY PORTFOLIO TRACKING LOG
+
+(Copy this table into Google Sheets, Notion, or a notebook and update every Sunday evening)
+
+Date	Out-of-Pocket Added ($)	Solid Vault Value ($)	Volatile Pools Value ($)	Unclaimed Fees ($)	Cash Withdrawn ($)	Net Total Value ($)	Notes / Adjustments
+Jan 01	$8.00	$0.00	$8.00	$0.00	$0.00	$8.00	Initial launch (+$1.50 rent/gas reserve)
+Jan 07	$0.00						
+Jan 14	$0.00						
+Jan 21	$0.00						
+Jan 28	$0.00						
+Feb 01	$20.00						Monthly injection #1
+Feb 07	$0.00						
+Feb 14	$0.00						
+
+Note: All DeFi liquidity pools carry smart contract and market volatility risks; never deposit funds you cannot afford to lose.
+You now have the complete blueprint ready for January 1. If you'd like one final check before launching, let me know:
+• Which network and DEX you plan to use on January 1 (e.g., Orca or Raydium on Solana, or Aerodrome/Uniswap on Base) so I can give you the exact button-by-button screen clicks for that specific interface.
+
+
+
+Because running two positions doubles your claim/swap transactions, only switch a pool from a single range to the 2-Layer Ladder once that specific pool reaches at least $30.00 – $50.00 ($15–$25 per layer). Until then—including your $8.00 launch in two days on January 1—stick to a single -2% to -25% range so gas fees stay tiny.
